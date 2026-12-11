@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "451409116319",
+    "project_id": "tabla-3a54d",
+    "storage_bucket": "tabla-3a54d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451409116319:android:6bba8dfc364fec723c36aa",
+        "android_client_info": {
+          "package_name": "com.tabla.music"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa15QcgbC_C4mBncWWFqMeeE1d809Lxzw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

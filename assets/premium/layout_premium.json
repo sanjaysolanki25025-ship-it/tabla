@@ -1,0 +1,35 @@
+[
+  {
+    "type_ads": 1,
+    "icon_image": "ic_remove_ads_menu_2",
+    "background_start_color": "#C63132",
+    "background_end_color": "#83181A",
+    "hover_start_color": "#F2AEAE",
+    "hover_end_color": "#845757",
+    "border_color": "#40485F",
+    "text_color": "#FFFFFF",
+    "text_type": 3
+  },
+  {
+    "type_ads": 2,
+    "icon_image": "ic_remove_ads_menu_3",
+    "background_start_color": "#C63132",
+    "background_end_color": "#83181A",
+    "hover_start_color": "#F2AEAE",
+    "hover_end_color": "#845757",
+    "border_color": "#40485F",
+    "text_color": "#FFFFFF",
+    "text_type": 3
+  },
+  {
+    "type_ads": 3,
+    "icon_image": "ic_remove_ads_menu_4",
+    "background_start_color": "#E26B00",
+    "background_end_color": "#C63B0F",
+    "hover_start_color": "#FFCDA0",
+    "hover_end_color": "#D38870",
+    "border_color": "#40485F",
+    "text_color": "#D5D5D5",
+    "text_type": 1
+  }
+]

@@ -1,0 +1,56 @@
+{
+    "app": "tabla",
+    "id": 60,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#beginner#undefined#undefined",
+    "genreOne": "beginner",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "name": "01. Beginner",
+    "bpm": 60,
+    "notes": [
+        {
+            "note": 4,
+            "time": 0
+        },
+        {
+            "note": 1,
+            "time": 1000
+        },
+        {
+            "note": 4,
+            "time": 2000
+        },
+        {
+            "note": 1,
+            "time": 3000
+        },
+        {
+            "note": 4,
+            "time": 4000
+        },
+        {
+            "note": 1,
+            "time": 5000
+        },
+        {
+            "note": 4,
+            "time": 5999
+        },
+        {
+            "note": 1,
+            "time": 6999
+        },
+        {
+            "note": 4,
+            "time": 7999
+        },
+        {
+            "note": 0,
+            "time": 8299
+        }
+    ],
+    "url_youtube": "https://youtu.be/-GS5HZ_tOGY",
+    "url_thumbnail": "lesson_beginner.png"
+}
